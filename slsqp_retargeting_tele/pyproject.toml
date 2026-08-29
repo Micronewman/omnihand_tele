@@ -1,0 +1,15 @@
+[project]
+name = "slsqp-retargeting-tele"
+version = "0.1.0"
+description = "Webcam-to-OmniHand teleoperation using constrained SLSQP retargeting"
+requires-python = ">=3.10"
+dependencies = [
+    "mediapipe==0.10.21",
+    "mujoco>=3.0,<4",
+    "numpy>=1.24,<2",
+    "opencv-contrib-python==4.11.0.86",
+    "pillow>=10",
+    "pyyaml>=6.0",
+    "scipy>=1.10",
+]
+

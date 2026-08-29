@@ -1,0 +1,64 @@
+# 参考资料（运行代码使用项目内提取版本）
+/refer/
+
+# OmniHand SDK 发布包体积较大；运行时通过 Conda 环境安装 Python wheel
+/vendor/agillink_omnihand_sdk/
+
+# Python 缓存和构建产物
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# 测试、类型检查和代码质量工具缓存
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# 编辑器和操作系统文件
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 本地环境和敏感配置
+.env
+.env.*
+!.env.example
+
+# 运行日志、录制数据和临时文件
+*.log
+*.tmp
+*.temp
+recordings/
+outputs/
+*.pkl
+*.pickle
+*.mp4
+*.avi
+*.mov
+
+# 本地打包文件
+*.tar
+*.tar.gz
+*.tgz
+*.zip

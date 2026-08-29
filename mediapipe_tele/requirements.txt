@@ -1,0 +1,6 @@
+# The demo uses the stable mp.solutions.hands API.
+mediapipe==0.10.21
+# MediaPipe 0.10.21 uses the contrib build; do not install opencv-python 5
+# alongside it because that build requires NumPy 2.
+opencv-contrib-python==4.11.0.86
+pillow>=10

@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "method": "calibrated_anatomical_angle",
+  "side": "right",
+  "open": {
+    "thumb_cmc_flexion": 0.445290253628043,
+    "thumb_mcp_flexion": 0.19905837587427389,
+    "thumb_ip_flexion": 0.04829820864062384,
+    "index_flexion": 0.08057790836471934,
+    "middle_flexion": 0.06591675109882278,
+    "ring_flexion": 0.040020093829664205,
+    "pinky_flexion": 0.09430519025563244,
+    "index_spread": -0.49352892061071735,
+    "middle_spread": -0.1602486260469296,
+    "ring_spread": 0.16402715186401412,
+    "pinky_spread": 0.49082547924713804,
+    "thumb_swing": -0.8485088686756851
+  },
+  "fist": {
+    "thumb_cmc_flexion": 0.5388248129224915,
+    "thumb_mcp_flexion": 0.8119920247820054,
+    "thumb_ip_flexion": 1.211792683098586,
+    "index_flexion": 2.5361190451068496,
+    "middle_flexion": 2.664087884236875,
+    "ring_flexion": 2.9173870902516463,
+    "pinky_flexion": 2.9158416413241786,
+    "index_spread": -0.49211121955692466,
+    "middle_spread": -0.17942636166839548,
+    "ring_spread": 0.16513963454058955,
+    "pinky_spread": 0.5063495832408171,
+    "thumb_swing": -0.47276710802258926
+  },
+  "thumb_in": -0.42396304920137234,
+  "thumb_out": -0.8928278121581271
+}

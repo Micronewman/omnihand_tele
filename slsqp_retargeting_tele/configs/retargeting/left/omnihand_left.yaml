@@ -1,0 +1,6 @@
+extends: "../base/omnihand.yaml"
+
+hand:
+  name: "omnihand_left"
+  side: "left"
+  mjcf_path: "../../../../vendor/omnihand_description-omnihandT2_1/assets/MJCF/omnihand_left.xml"
